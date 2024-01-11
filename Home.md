@@ -5,7 +5,9 @@ In this page are the journal entries for this term. Each entry is a separate pag
 My name is James Shi and I'm in my 4th year of the BCH specialist program.
 
 [Email] jamess.shi@mail.utoronto.ca
+
 GitHub Username: jamesshi567
+
 Device Type: Windows (kind of old too)
 
 ## Personal Repo Link
