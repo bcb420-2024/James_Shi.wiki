@@ -10,8 +10,5 @@ GitHub Username: jamesshi567
 
 Device Type: Windows (kind of old too)
 
-## Personal Repo Link
-
-
 ## Journal Links
 1.1
