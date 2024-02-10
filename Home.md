@@ -16,3 +16,5 @@ Device Type: Windows (kind of old too)
 [1.2 - HW 1 Dockerfile](https://github.com/bcb420-2024/James_Shi/wiki/1.2-%E2%80%90-Creating-my-own-Docker-image)
 
 [1.3 - R Basics](https://github.com/bcb420-2024/James_Shi/wiki/1.3-%E2%80%90-R-Basics-Overview)
+
+[1.4 - RNA-seq reading](https://github.com/bcb420-2024/James_Shi/wiki/1.4-%E2%80%90-Notes-on-Reading)
