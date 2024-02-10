@@ -12,3 +12,4 @@ Device Type: Windows (kind of old too)
 
 ## Journal Links
 [1.1 - General Course Prep](https://github.com/bcb420-2024/James_Shi/wiki/1.1-%E2%80%90-General-Course-Prep)
+[1.2 - HW 1 Dockerfile](https://github.com/bcb420-2024/James_Shi/wiki/1.2-%E2%80%90-Creating-my-own-Docker-image)
