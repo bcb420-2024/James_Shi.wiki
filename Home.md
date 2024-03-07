@@ -24,3 +24,5 @@ Device Type: Windows (kind of old too)
 [2.2 - Normalization Methods](https://github.com/bcb420-2024/James_Shi/wiki/2.2-%E2%80%90-Reading-on-Normalization-Methods)
 
 [2.3 - HW 2 Annotation Data Set](https://github.com/bcb420-2024/James_Shi/wiki/2.3-%E2%80%90-Finding-an-annotation-data-set)
+
+[3.1 - Reading on edgeR](https://github.com/bcb420-2024/James_Shi/wiki/3.1-%E2%80%90-Reading-Notes-on-EdgeR)
