@@ -8,7 +8,7 @@ My name is James Shi and I'm in my 4th year of the BCH specialist program.
 
 GitHub Username: jamesshi567
 
-Device Type: Windows (kind of old too)
+Device Type: Windows 
 
 ## Journal Links
 [1.1 - General Course Prep](https://github.com/bcb420-2024/James_Shi/wiki/1.1-%E2%80%90-General-Course-Prep)
