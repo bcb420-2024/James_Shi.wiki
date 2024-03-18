@@ -32,3 +32,5 @@ Device Type: Windows (kind of old too)
 [4.0 - Assignment 2](https://github.com/bcb420-2024/James_Shi/wiki/4.0-%E2%80%90-Assignment-2-Documentation)
 
 [4.1 - GSEA Homework](https://github.com/bcb420-2024/James_Shi/wiki/4.1-%E2%80%90-GSEA-Homework)
+
+[4.2 - GSEA Readings](https://github.com/bcb420-2024/James_Shi/wiki/4.2-%E2%80%90-GSEA-Reading-Notes)
