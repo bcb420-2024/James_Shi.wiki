@@ -31,6 +31,8 @@ Device Type: Windows
 
 [3.3 - Annotation Decay Reading](https://github.com/bcb420-2024/James_Shi/wiki/3.3-%E2%80%90-Reading-Notes-on-Annotation-Decay)
 
+[3.4 - ORA Gold Standard Reading](https://github.com/bcb420-2024/James_Shi/wiki/3.4-%E2%80%90-Reading-Notes-on-ORA-Gold-Standard)
+
 [4.0 - Assignment 2](https://github.com/bcb420-2024/James_Shi/wiki/4.0-%E2%80%90-Assignment-2-Documentation)
 
 [4.1 - GSEA Homework](https://github.com/bcb420-2024/James_Shi/wiki/4.1-%E2%80%90-GSEA-Homework)
