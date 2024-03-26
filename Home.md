@@ -29,7 +29,7 @@ Device Type: Windows
 | [5.1 - GSEA Homework](https://github.com/bcb420-2024/James_Shi/wiki/4.1-%E2%80%90-GSEA-Homework) | Homework |
 | [5.2 - GSEA Readings](https://github.com/bcb420-2024/James_Shi/wiki/4.2-%E2%80%90-GSEA-Reading-Notes)  | Reading |
 | [5.3 - Enrichment Pipeline Reading](https://github.com/bcb420-2024/James_Shi/wiki/5.3-%E2%80%90-Reading-on-Enrichment-Pipelines) | Reading |
-| [5.3 - Enrichment Pipeline Reading](https://github.com/bcb420-2024/James_Shi/wiki/5.3-%E2%80%90-Reading-on-Enrichment-Pipelines) | Assignment |
+| [6.0 - A3](https://github.com/bcb420-2024/James_Shi/wiki/6.0-%E2%80%90-Assignment-3) | Assignment |
 
 
 
