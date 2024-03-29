@@ -2,7 +2,7 @@ Welcome to James' wiki!
 In this page are the journal entries for this term. Each entry is a separate page with a date and title.
 
 ## About me
-My name is James Shi and I'm in my 4th year of the BCH specialist program.
+My name is James Shi and I'm in my 4th year of the BCH specialist program. 
 
 [Email] jamess.shi@mail.utoronto.ca
 
@@ -11,6 +11,7 @@ GitHub Username: jamesshi567
 Device Type: Windows 
 
 ## Journal Links
+Below is a table with a link to each journal entry. The second column describes the type of work the entry entails. 
 | Entry Link | Description |
 | ------------- | ------------- |
 | [1.1 - General Course Prep](https://github.com/bcb420-2024/James_Shi/wiki/1.1-%E2%80%90-General-Course-Prep)  | Prep Material  |
