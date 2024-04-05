@@ -23,6 +23,7 @@ Below is a table with a link to each journal entry. The second column describes 
 | [2.1 - A1](https://github.com/bcb420-2024/James_Shi/wiki/2.1-%E2%80%90-Assignment-1) | Assignment  |
 | [2.2 - Normalization Methods](https://github.com/bcb420-2024/James_Shi/wiki/2.2-%E2%80%90-Reading-on-Normalization-Methods)  | Reading |
 | [2.3 - HW 2 Annotation Data Set](https://github.com/bcb420-2024/James_Shi/wiki/2.3-%E2%80%90-Finding-an-annotation-data-set)  | Homework  |
+| [2.4 - Reading on TMM normalization](https://github.com/bcb420-2024/James_Shi/wiki/2.4-%E2%80%90-Reading-notes-on-TMM-normalization) | Reading |
 | [3.1 - Reading on differential expression analysis pipeline](https://github.com/bcb420-2024/James_Shi/wiki/3.1-%E2%80%90-Reading-notes-on-differential-expression-analysis-protocol) | Reading |
 | [3.2 - Reading on edgeR](https://github.com/bcb420-2024/James_Shi/wiki/3.1-%E2%80%90-Reading-Notes-on-EdgeR)  | Reading  |
 | [3.3 - HW on g:Profiler](https://github.com/bcb420-2024/James_Shi/wiki/3.2-%E2%80%90-HW-g:Profiler)  | Homework |
